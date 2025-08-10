@@ -1,0 +1,12 @@
+
+SkinType,Ingredients,Humidity,UsageFrequency,Sensitivity,Age,Effectiveness
+Oily,Retinol,55,2,Low,22,7.8
+Dry,HyaluronicAcid,30,1,High,30,6.2
+Combination,Niacinamide,65,3,Medium,25,8.1
+Sensitive,Ceramides,45,2,High,28,7.5
+Oily,SalicylicAcid,70,2,Low,21,8.4
+Dry,VitaminC,40,1,Medium,35,6.9
+Sensitive,GreenTea,50,3,High,27,7.1
+Combination,AloeVera,60,2,Medium,24,7.9
+Normal,Peptides,55,1,Low,29,8.0
+Normal,Retinol,60,2,Medium,26,7.6

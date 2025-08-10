@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Skincare Effectiveness Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💖 Skincare Effectiveness Predictor</h1>
+        <form action="/predict" method="post">
+            <label>Skin Type:</label>
+            <select name="skin">
+                <option>Oily</option>
+                <option>Dry</option>
+                <option>Sensitive</option>
+                <option>Combination</option>
+                <option>Normal</option>
+            </select>
+
+            <label>Key Ingredient:</label>
+            <select name="ingredient">
+                <option>Retinol</option>
+                <option>HyaluronicAcid</option>
+                <option>Niacinamide</option>
+                <option>Ceramides</option>
+                <option>SalicylicAcid</option>
+                <option>VitaminC</option>
+                <option>GreenTea</option>
+                <option>AloeVera</option>
+                <option>Peptides</option>
+            </select>
+
+            <label>Humidity (%):</label>
+            <input type="number" name="humidity" required>
+
+            <label>Usage Frequency (per day):</label>
+            <input type="number" name="frequency" required>
+
+            <label>Sensitivity:</label>
+            <select name="sensitivity">
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+
+            <label>Age:</label>
+            <input type="number" name="age" required>
+
+            <button type="submit">Predict</button>
+        </form>
+    </div>
+</body>
+</html>
